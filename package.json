@@ -1,0 +1,13 @@
+{
+  "name": "bmi-calculator",
+  "version": "1.0.0",
+  "description": "BMI calculator with Express routing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
